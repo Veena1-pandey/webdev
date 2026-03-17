@@ -1,2 +1,2 @@
 # webdev
-this is my webdev repo ingithub.
+this is my webdev repo in github.
